@@ -1,35 +1,23 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hitendra Kumar · Graph Algorithms</title>
-<meta name="description" content="Hitendra Kumar's research and publications in parameterized complexity, graph algorithms and graph modification.">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#faf9f4;color:#172e31;font:17px/1.6 system-ui,sans-serif}main,header,footer{width:min(1100px,90%);margin:auto}header,nav,footer,.heading{display:flex;align-items:center;justify-content:space-between;gap:1em}header,footer{padding:24px 0;font-size:15px}header,.heading{border-bottom:1px solid #bfcac6}nav{gap:clamp(14px,3vw,42px)}a{color:inherit;text-decoration:none}a:hover,a:focus-visible{color:#ab4026;text-decoration:underline;text-underline-offset:5px}.brand{font:bold 30px Georgia;letter-spacing:-2px}.brand span,.num{color:#c34c2e}section{padding:64px 0}.intro{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:5%;padding:76px 0}h1,h2,h3{font:normal 1em/1.12 Georgia,serif;margin:0}h1{font-size:clamp(54px,7.4vw,94px);letter-spacing:-.065em;margin:15px 0 22px}h2{font-size:clamp(34px,4vw,48px);letter-spacing:-.045em}h3{font-size:26px;margin:14px 0}p{color:#435959;margin:10px 0}.label,.num,small{font:600 12px/1.6 monospace;letter-spacing:.09em;text-transform:uppercase;color:#126a63}.num{color:#ac442a}.button{display:inline-block;background:#125e58;color:white;padding:12px 21px;margin-top:19px;border-radius:6px;font-size:15px}.button:hover,.button:focus-visible{background:#163536;color:white}.button span{padding-left:14px}figure{margin:0;text-align:center}svg{width:100%;max-width:440px;display:block;margin:auto}figcaption{font:italic 16px Georgia;color:#486464}.heading{padding-bottom:22px;flex-wrap:wrap}.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:30px}.topics p,article p{font-size:15px}#research{border-top:1px solid #bfcac6;padding-top:42px}article{display:grid;grid-template-columns:155px 1fr 30px;gap:16px;padding:26px 0;border-bottom:1px solid #d2d9d3}article h3{font-size:23px;margin:0;line-height:1.28}article p{margin:6px 0 0}article a:after{content:'↗';position:absolute;right:0;color:#126a63}article{position:relative}footer{padding-bottom:42px}
-@media(max-width:750px){.intro,.topics{grid-template-columns:1fr;gap:32px}.intro,section{padding:40px 0}svg{max-width:310px}article{grid-template-columns:1fr;gap:8px;padding-right:25px}header{font-size:14px}.brand{font-size:25px}article a:after{top:24px}.heading a{font-size:15px}}
-</style></head>
-<body id="top"><header><a class="brand" href="#top" aria-label="Hitendra Kumar home">HK<span>.</span></a><nav><a href="#about">About</a><a href="#research">Research</a><a href="#papers">Publications</a></nav></header>
-<main>
-<section class="intro" id="about"><div>
-<div class="label">Theoretical computer science</div>
-<h1>Hitendra Kumar</h1>
-<p>I study graph algorithms and parameterized complexity. My research asks how the structure of a graph affects the time it takes to solve problems on it.</p>
-<p>I completed my PhD at IISER Pune, where I worked on graph editing and MaxMin problems.</p>
-<a class="button" href="#papers">Selected publications <span>↓</span></a></div>
-<figure><svg viewBox="0 0 440 350" role="img" aria-label="The Petersen graph with its five spokes highlighted as a perfect matching">
-<defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#cedad4"/></pattern></defs>
-<rect width="440" height="350" fill="url(#dots)"/>
-<g transform="translate(220 181)" stroke="#24645e" stroke-width="2.6" fill="none">
-<path d="M0 -158L150 -49 93 128 -93 128 -150 -49Z M0 -78L46 63 -74 -24 74 -24 -46 63Z"/>
-<g id="spoke"><path d="M0 -158V-78" stroke="#d45633" stroke-width="5"/><circle cy="-158" r="10" fill="#155a53" stroke="#faf9f4"/><circle cy="-78" r="9" fill="#d45633" stroke="#faf9f4"/></g>
-<use href="#spoke" transform="rotate(72)"/><use href="#spoke" transform="rotate(144)"/><use href="#spoke" transform="rotate(216)"/><use href="#spoke" transform="rotate(288)"/></g></svg><figcaption>A perfect matching in the Petersen graph</figcaption></figure></section>
-<section id="research"><div class="heading"><h2>Research interests</h2></div>
-<div class="topics"><div><span class="num">01</span><h3>Graph modification</h3><p>How many edits or vertex splits does it take to transform a graph into one with a prescribed structure?</p></div>
-<div><span class="num">02</span><h3>MaxMin problems</h3><p>How large can a minimal separator be if removing any one of its vertices from the solution destroys the separation?</p></div>
-<div><span class="num">03</span><h3>Paths and cycles</h3><p>How do restrictions on walk lengths change the complexity of finding Hamiltonian paths and cycles?</p></div></div></section>
-<section id="papers"><div class="heading"><h2>Selected publications</h2><a href="https://dblp.org/pid/326/0323.html">Full list on DBLP ↗</a></div>
-<article><small>IWOCA 2026</small><div><h3><a href="https://dblp.org/rec/conf/iwoca/KumarPS26.html">Tight Upper Bounds on Color Reversal by Local Inversions</a></h3><p>Hitendra Kumar, Kumud Singh Porte, R. B. Sandeep</p></div></article>
-<article><small>ICTCS 2026</small><div><h3><a href="https://arxiv.org/abs/2510.26938">Inclusive and Exclusive Vertex Splitting into Specific Graph Classes: NP Hardness and Algorithms</a></h3><p>Ajinkya Gaikwad, Hitendra Kumar, Soumen Maity, S. Padmapriya, Praneet Kumar Patra, Harsh Sanklecha</p></div></article>
-<article><small>STACS 2025</small><div><h3><a href="https://arxiv.org/abs/2502.10449">MaxMin Separation Problems: FPT Algorithms for <i>st</i>-Separator and Odd Cycle Transversal</a></h3><p>Ajinkya Gaikwad, Hitendra Kumar, Soumen Maity, Saket Saurabh, Roohani Sharma</p></div></article>
-<article><small>Preprint 2026</small><div><h3><a href="https://arxiv.org/abs/2610.18300">The Complexity of Hamiltonian Cycles and Paths with Prescribed Walk Lengths</a></h3><p>Hitendra Kumar, Mathieu Mari, R. B. Sandeep</p></div></article>
-<article><small>Preprint 2026</small><div><h3><a href="https://arxiv.org/abs/2610.20769">Eccentricity Shortest Path: the structural parameter landscape</a></h3><p>Anand Babu, Ashwin Jacob, Hitendra Kumar, R. B. Sandeep</p></div></article>
-</section></main><footer>Hitendra Kumar<a href="#top">Back to top ↑</a></footer></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hitendra Kumar · Home</title><link rel="stylesheet" href="style.css"></head>
+<body><header><nav><a class="brand" href="index.html">Hitendra Kumar</a><a href="index.html" aria-current="page">Home</a><a href="publications.html">Publications</a><a href="visits.html">Research visits</a><a href="teaching.html">Teaching</a><a href="Hitendra-Kumar-CV.pdf">CV ↗</a></nav></header>
+<div class="wrap"><aside>
+<svg viewBox="0 0 150 150" role="img" aria-label="Hitendra Kumar monogram"><circle cx="75" cy="75" r="74" fill="#123f4b"/>
+<path stroke="#88c4b9" stroke-width="1.6" fill="none" d="M13 88L34 30 89 14 134 55 125 112 69 138 13 88M13 88L69 138M34 30L134 55M13 88L125 112" opacity=".47"/>
+<g fill="#f4bb81"><circle cx="34" cy="30" r="5"/><circle cx="134" cy="55" r="5"/><circle cx="69" cy="138" r="5"/></g><text x="75" y="91" fill="white" text-anchor="middle" font-size="49" font-family="Georgia,serif">HK</text></svg>
+<div><strong>Hitendra Kumar</strong><br>Research Associate<br>IIT Dharwad, India</div>
+<div class="contact"><a href="mailto:hitendra.kumar1729@gmail.com">Email</a> <a href="https://dblp.org/pid/326/0323.html">DBLP ↗</a> <a href="https://github.com/hitendrakumar0">GitHub ↗</a> <a href="http://dr.iiserpune.ac.in:8080/xmlui/bitstream/handle/123456789/10640/20172025_Hitendra_PhD_Thesis.pdf?sequence=1&amp;isAllowed=y">PhD thesis ↗</a></div>
+</aside><main><h1>About me</h1>
+<p>I am a Research Associate at <a href="https://www.iitdh.ac.in/">IIT Dharwad</a>. I study graph algorithms and parameterized complexity, with a particular interest in fixed-parameter algorithms and kernelization.</p>
+<p>I completed my PhD in theoretical computer science at <a href="https://www.iiserpune.ac.in/">IISER Pune</a> in 2025 under the supervision of <a href="https://sites.google.com/site/maitysoumeniiser/home">Soumen Maity</a>. My thesis, <a href="http://dr.iiserpune.ac.in:8080/xmlui/bitstream/handle/123456789/10640/20172025_Hitendra_PhD_Thesis.pdf?sequence=1&amp;isAllowed=y"><i>The Parameterized Complexity of Graph Editing &amp; MaxMin Problems</i></a>, explores two kinds of questions. How few changes can give a graph a desired structure? How large can a solution be if every element of it is essential?</p>
+<h2>Research highlights</h2><div class="row"><time>Graph editing</time><div>When can splitting vertices transform a graph into a simpler one? <a href="publications.html#paper2">Read the paper ↗</a></div></div>
+<div class="row"><time>MaxMin problems</time><div>How large can an inclusion-wise minimal separator or odd cycle transversal be? <a href="publications.html#paper0">Read the paper ↗</a></div></div>
+<div class="row"><time>Hamiltonicity</time><div>What changes when consecutive vertices of a tour can be joined by walks of prescribed lengths? <a href="publications.html#paper4">Read the paper ↗</a></div></div>
+<h2>News</h2><div class="row"><time>Oct 2026</time><div>New preprints on <a href="https://arxiv.org/abs/2610.18300">Hamiltonian cycles and paths</a> and <a href="https://arxiv.org/html/2610.20769v1">eccentricity shortest paths</a>.</div></div>
+<div class="row"><time>Aug 2026</time><div>I joined IIT Dharwad as a Research Associate after a research visit to BITS Pilani, Goa.</div></div>
+<div class="row"><time>Jun 2026</time><div>I visited <a href="https://tcs.nju.edu.cn/">Nanjing University</a> to work with <a href="https://tcs.nju.edu.cn/bingkai/">Bingkai Lin</a>.</div></div>
+<h2>Education</h2><div class="row"><time>2017–2025</time><div>Integrated PhD, IISER Pune. MS in Mathematics and PhD in Theoretical Computer Science.</div></div>
+<div class="row"><time>2013–2016</time><div>BSc, Govt. VYTPG Autonomous College, Durg.</div></div>
+</main></div>
+<footer>© 2026 Hitendra Kumar · <a href="mailto:hitendra.kumar1729@gmail.com">hitendra.kumar1729@gmail.com</a></footer></body></html>
